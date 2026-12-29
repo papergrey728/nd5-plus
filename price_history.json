@@ -30079,5 +30079,818 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "checked_at": "2026-12-29T07:20:44",
+    "ticketjam": {
+      "overall": {
+        "min": 8000,
+        "median": 30000,
+        "avg": 33663,
+        "count": 155
+      },
+      "overall_sold": null,
+      "by_date": {
+        "2026-12-31 22:00": {
+          "min": 8000,
+          "median": 30000,
+          "avg": 30549,
+          "count": 43
+        },
+        "2027-01-01 18:00": {
+          "min": 11000,
+          "median": 31000,
+          "avg": 33133,
+          "count": 30
+        },
+        "2027-01-15 18:00": {
+          "min": 17999,
+          "median": 33000,
+          "avg": 34518,
+          "count": 49
+        },
+        "2027-01-16 17:00": {
+          "min": 18000,
+          "median": 32000,
+          "avg": 36933,
+          "count": 33
+        }
+      },
+      "by_date_sold": {},
+      "by_category": {
+        "ランダム": {
+          "min": 8000,
+          "median": 23000,
+          "avg": 25476,
+          "count": 38
+        },
+        "番手": {
+          "min": 11800,
+          "median": 26000,
+          "avg": 28290,
+          "count": 39
+        },
+        "同行": {
+          "min": 24000,
+          "median": 41000,
+          "avg": 42091,
+          "count": 22
+        },
+        "QR": {
+          "min": 25000,
+          "median": 38000,
+          "avg": 40467,
+          "count": 48
+        },
+        "立見": {
+          "min": null,
+          "median": null,
+          "avg": null,
+          "count": 0
+        },
+        "一般": {
+          "min": null,
+          "median": null,
+          "avg": null,
+          "count": 0
+        },
+        "制作開放席": {
+          "min": null,
+          "median": null,
+          "avg": null,
+          "count": 0
+        },
+        "Others": {
+          "min": 27000,
+          "median": 35000,
+          "avg": 34750,
+          "count": 8
+        }
+      },
+      "by_date_category": {
+        "2026-12-31 22:00": {
+          "ランダム": {
+            "min": 8000,
+            "median": 26200,
+            "avg": 28443,
+            "count": 7
+          },
+          "番手": {
+            "min": 11800,
+            "median": 21500,
+            "avg": 21027,
+            "count": 11
+          },
+          "同行": {
+            "min": 24000,
+            "median": 37000,
+            "avg": 36167,
+            "count": 6
+          },
+          "QR": {
+            "min": 25000,
+            "median": 32111,
+            "avg": 34889,
+            "count": 16
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 27000,
+            "median": 36000,
+            "avg": 36000,
+            "count": 3
+          }
+        },
+        "2027-01-01 18:00": {
+          "ランダム": {
+            "min": 11000,
+            "median": 12000,
+            "avg": 14222,
+            "count": 9
+          },
+          "番手": {
+            "min": 25000,
+            "median": 30000,
+            "avg": 30000,
+            "count": 2
+          },
+          "同行": {
+            "min": 25000,
+            "median": 46000,
+            "avg": 46167,
+            "count": 6
+          },
+          "QR": {
+            "min": 27000,
+            "median": 36500,
+            "avg": 41417,
+            "count": 12
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 32000,
+            "median": 32000,
+            "avg": 32000,
+            "count": 1
+          }
+        },
+        "2027-01-15 18:00": {
+          "ランダム": {
+            "min": 17999,
+            "median": 30000,
+            "avg": 29222,
+            "count": 9
+          },
+          "番手": {
+            "min": 18000,
+            "median": 27000,
+            "avg": 30684,
+            "count": 19
+          },
+          "同行": {
+            "min": 35000,
+            "median": 40000,
+            "avg": 41250,
+            "count": 4
+          },
+          "QR": {
+            "min": 28000,
+            "median": 42250,
+            "avg": 40814,
+            "count": 14
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 35000,
+            "median": 35000,
+            "avg": 36333,
+            "count": 3
+          }
+        },
+        "2027-01-16 17:00": {
+          "ランダム": {
+            "min": 18000,
+            "median": 23999,
+            "avg": 29077,
+            "count": 13
+          },
+          "番手": {
+            "min": 22000,
+            "median": 30000,
+            "avg": 32714,
+            "count": 7
+          },
+          "同行": {
+            "min": 30000,
+            "median": 38500,
+            "avg": 44500,
+            "count": 6
+          },
+          "QR": {
+            "min": 38000,
+            "median": 53500,
+            "avg": 52633,
+            "count": 6
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 29000,
+            "median": 29000,
+            "avg": 29000,
+            "count": 1
+          }
+        }
+      },
+      "by_date_category_sold": {}
+    },
+    "ticketen": {
+      "overall": {
+        "min": 500,
+        "median": 23000,
+        "avg": 25651,
+        "count": 1142
+      },
+      "overall_sold": {
+        "min": 500,
+        "median": 15000,
+        "avg": 17212,
+        "count": 679
+      },
+      "by_date": {
+        "2026-12-31 22:00": {
+          "min": 900,
+          "median": 19000,
+          "avg": 22636,
+          "count": 430
+        },
+        "2027-01-01 18:00": {
+          "min": 500,
+          "median": 25000,
+          "avg": 25418,
+          "count": 164
+        },
+        "2027-01-15 18:00": {
+          "min": 1000,
+          "median": 25000,
+          "avg": 28071,
+          "count": 317
+        },
+        "2027-01-16 17:00": {
+          "min": 1999,
+          "median": 26000,
+          "avg": 28109,
+          "count": 231
+        }
+      },
+      "by_date_sold": {
+        "2026-12-31 22:00": {
+          "min": 500,
+          "median": 15000,
+          "avg": 16365,
+          "count": 282
+        },
+        "2027-01-01 18:00": {
+          "min": 500,
+          "median": 15000,
+          "avg": 16565,
+          "count": 168
+        },
+        "2027-01-15 18:00": {
+          "min": 500,
+          "median": 14500,
+          "avg": 16336,
+          "count": 110
+        },
+        "2027-01-16 17:00": {
+          "min": 500,
+          "median": 20000,
+          "avg": 20943,
+          "count": 119
+        }
+      },
+      "by_category": {
+        "ランダム": {
+          "min": 500,
+          "median": 9000,
+          "avg": 12173,
+          "count": 253
+        },
+        "番手": {
+          "min": 4000,
+          "median": 22000,
+          "avg": 25240,
+          "count": 618
+        },
+        "同行": {
+          "min": 10000,
+          "median": 35000,
+          "avg": 39248,
+          "count": 121
+        },
+        "QR": {
+          "min": 15000,
+          "median": 35000,
+          "avg": 39892,
+          "count": 116
+        },
+        "立見": {
+          "min": null,
+          "median": null,
+          "avg": null,
+          "count": 0
+        },
+        "一般": {
+          "min": 12000,
+          "median": 12000,
+          "avg": 12000,
+          "count": 1
+        },
+        "制作開放席": {
+          "min": 45000,
+          "median": 51000,
+          "avg": 56267,
+          "count": 3
+        },
+        "Others": {
+          "min": 7500,
+          "median": 33000,
+          "avg": 35277,
+          "count": 30
+        }
+      },
+      "by_date_category": {
+        "2026-12-31 22:00": {
+          "ランダム": {
+            "min": 900,
+            "median": 5000,
+            "avg": 9985,
+            "count": 85
+          },
+          "番手": {
+            "min": 4000,
+            "median": 18500,
+            "avg": 21493,
+            "count": 255
+          },
+          "同行": {
+            "min": 10000,
+            "median": 30000,
+            "avg": 40608,
+            "count": 25
+          },
+          "QR": {
+            "min": 15000,
+            "median": 35000,
+            "avg": 38627,
+            "count": 51
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": 45000,
+            "median": 51000,
+            "avg": 56267,
+            "count": 3
+          },
+          "Others": {
+            "min": 7500,
+            "median": 19000,
+            "avg": 22755,
+            "count": 11
+          }
+        },
+        "2027-01-01 18:00": {
+          "ランダム": {
+            "min": 500,
+            "median": 5000,
+            "avg": 10534,
+            "count": 39
+          },
+          "番手": {
+            "min": 10342,
+            "median": 22500,
+            "avg": 24412,
+            "count": 71
+          },
+          "同行": {
+            "min": 10000,
+            "median": 31000,
+            "avg": 36358,
+            "count": 26
+          },
+          "QR": {
+            "min": 25000,
+            "median": 35000,
+            "avg": 38782,
+            "count": 22
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 30000,
+            "median": 33000,
+            "avg": 37667,
+            "count": 6
+          }
+        },
+        "2027-01-15 18:00": {
+          "ランダム": {
+            "min": 1000,
+            "median": 10000,
+            "avg": 12548,
+            "count": 59
+          },
+          "番手": {
+            "min": 8000,
+            "median": 25000,
+            "avg": 28488,
+            "count": 185
+          },
+          "同行": {
+            "min": 25000,
+            "median": 33500,
+            "avg": 37375,
+            "count": 44
+          },
+          "QR": {
+            "min": 25000,
+            "median": 33000,
+            "avg": 42109,
+            "count": 23
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": 12000,
+            "median": 12000,
+            "avg": 12000,
+            "count": 1
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 35000,
+            "median": 40000,
+            "avg": 52600,
+            "count": 5
+          }
+        },
+        "2027-01-16 17:00": {
+          "ランダム": {
+            "min": 1999,
+            "median": 11750,
+            "avg": 15428,
+            "count": 70
+          },
+          "番手": {
+            "min": 12000,
+            "median": 27000,
+            "avg": 29107,
+            "count": 107
+          },
+          "同行": {
+            "min": 25000,
+            "median": 36500,
+            "avg": 44000,
+            "count": 26
+          },
+          "QR": {
+            "min": 28000,
+            "median": 42000,
+            "avg": 41790,
+            "count": 20
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 10000,
+            "median": 40000,
+            "avg": 39875,
+            "count": 8
+          }
+        }
+      },
+      "by_date_category_sold": {
+        "2026-12-31 22:00": {
+          "ランダム": {
+            "min": 500,
+            "median": 3000,
+            "avg": 5524,
+            "count": 92
+          },
+          "番手": {
+            "min": 4500,
+            "median": 15000,
+            "avg": 15415,
+            "count": 106
+          },
+          "同行": {
+            "min": 12000,
+            "median": 27000,
+            "avg": 29292,
+            "count": 24
+          },
+          "QR": {
+            "min": 17000,
+            "median": 27000,
+            "avg": 29282,
+            "count": 44
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 18000,
+            "median": 27500,
+            "avg": 30081,
+            "count": 16
+          }
+        },
+        "2027-01-01 18:00": {
+          "ランダム": {
+            "min": 500,
+            "median": 3500,
+            "avg": 5239,
+            "count": 50
+          },
+          "番手": {
+            "min": 5000,
+            "median": 15000,
+            "avg": 17537,
+            "count": 64
+          },
+          "同行": {
+            "min": 11400,
+            "median": 27500,
+            "avg": 27578,
+            "count": 18
+          },
+          "QR": {
+            "min": 22000,
+            "median": 29000,
+            "avg": 29667,
+            "count": 21
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 1900,
+            "median": 22000,
+            "avg": 18613,
+            "count": 15
+          }
+        },
+        "2027-01-15 18:00": {
+          "ランダム": {
+            "min": 500,
+            "median": 4750,
+            "avg": 7041,
+            "count": 46
+          },
+          "番手": {
+            "min": 1000,
+            "median": 15000,
+            "avg": 16046,
+            "count": 27
+          },
+          "同行": {
+            "min": 10000,
+            "median": 25500,
+            "avg": 25733,
+            "count": 10
+          },
+          "QR": {
+            "min": 13000,
+            "median": 26000,
+            "avg": 25969,
+            "count": 17
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 25000,
+            "median": 30000,
+            "avg": 34100,
+            "count": 10
+          }
+        },
+        "2027-01-16 17:00": {
+          "ランダム": {
+            "min": 500,
+            "median": 7500,
+            "avg": 10755,
+            "count": 47
+          },
+          "番手": {
+            "min": 5170,
+            "median": 19000,
+            "avg": 19302,
+            "count": 31
+          },
+          "同行": {
+            "min": 30000,
+            "median": 37500,
+            "avg": 37880,
+            "count": 10
+          },
+          "QR": {
+            "min": 25000,
+            "median": 32000,
+            "avg": 34804,
+            "count": 23
+          },
+          "立見": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "一般": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "制作開放席": {
+            "min": null,
+            "median": null,
+            "avg": null,
+            "count": 0
+          },
+          "Others": {
+            "min": 11000,
+            "median": 28000,
+            "avg": 26138,
+            "count": 8
+          }
+        }
+      }
+    }
   }
 ]
